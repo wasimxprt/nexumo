@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Portfolio | Nexumo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Nexumo Logo" style="height: 55px; border-radius: 4px;"></a>
+      <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="industries.html" class="nav-link">Industries</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="audit.html" class="btn btn-primary" style="margin-left: 15px;">Free Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="padding: 180px 0 140px; position: relative;">
+    <div class="container grid grid-2" style="position: relative; z-index: 2; align-items: center;">
+      <div>
+        <span style="display: inline-block; padding: 5px 15px; background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.2); border-radius: 20px; color: var(--primary-light); font-size: 0.85rem; font-weight: 600; margin-bottom: 20px;">
+          Work That Drives Results
+        </span>
+        <h1 style="font-size: 3.5rem; font-weight: 800; margin-bottom: 20px;">Our Portfolio</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin-bottom: 40px;">
+          Explore a selection of our recent projects across websites, mobile apps, and digital systems. Each solution is crafted with strategy, designed for performance, and built to help businesses grow.
+        </p>
+        
+        <div style="display: flex; gap: 40px; margin-top: 20px;">
+          <div style="display: flex; align-items: center; gap: 15px;">
+            <div style="width: 50px; height: 50px; background: rgba(37,99,235,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 1.5rem;">
+              <i class="fa-solid fa-desktop"></i>
+            </div>
+            <div>
+              <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 2px;">120+</h3>
+              <p style="font-size: 0.8rem; color: #64748b;">Projects Delivered</p>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 15px;">
+            <div style="width: 50px; height: 50px; background: rgba(37,99,235,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 1.5rem;">
+              <i class="fa-regular fa-face-smile"></i>
+            </div>
+            <div>
+              <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 2px;">98%</h3>
+              <p style="font-size: 0.8rem; color: #64748b;">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Portfolio Preview" style="border-radius: 12px; box-shadow: var(--shadow-glow); border: 1px solid var(--secondary-border);">
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter & Grid -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Filters -->
+      <div style="background: var(--white); padding: 10px; border-radius: 50px; display: inline-flex; justify-content: center; margin: -100px auto 40px; position: relative; z-index: 10; box-shadow: var(--shadow-md); border: 1px solid #e2e8f0; width: 100%; max-width: 900px; overflow-x: auto;">
+        <button style="padding: 12px 25px; border-radius: 40px; background: var(--primary); color: var(--white); border: none; font-weight: 600; cursor: pointer; flex-shrink: 0;"><i class="fa-solid fa-layer-group" style="margin-right: 8px;"></i> All Projects</button>
+        <button style="padding: 12px 25px; border-radius: 40px; background: transparent; color: #64748b; border: none; font-weight: 600; cursor: pointer; flex-shrink: 0;"><i class="fa-solid fa-desktop" style="margin-right: 8px;"></i> Websites</button>
+        <button style="padding: 12px 25px; border-radius: 40px; background: transparent; color: #64748b; border: none; font-weight: 600; cursor: pointer; flex-shrink: 0;"><i class="fa-solid fa-mobile-screen" style="margin-right: 8px;"></i> Mobile Apps</button>
+        <button style="padding: 12px 25px; border-radius: 40px; background: transparent; color: #64748b; border: none; font-weight: 600; cursor: pointer; flex-shrink: 0;"><i class="fa-solid fa-cart-shopping" style="margin-right: 8px;"></i> E-commerce</button>
+        <button style="padding: 12px 25px; border-radius: 40px; background: transparent; color: #64748b; border: none; font-weight: 600; cursor: pointer; flex-shrink: 0;"><i class="fa-regular fa-calendar-check" style="margin-right: 8px;"></i> Booking Systems</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="grid grid-3">
+        <!-- Project 1 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Luxe Salon" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">Luxe Salon</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">Elegant website for a premium beauty salon with online booking and service showcase.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Booking System</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="FitFlex Gym" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">FitFlex Gym</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">High-performance website for a gym with membership plans and class scheduling.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Membership System</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Bellissimo" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">Bellissimo Restaurant</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">Restaurant website with menu, online ordering, and table reservation system.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Online Ordering</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80" alt="CarePlus Clinic" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">CarePlus Clinic</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">Professional website for a clinic with doctor profiles and appointment booking.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Booking System</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Sparkle Clean" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">Sparkle Clean</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">Modern website for a cleaning company with service packages and instant quotes.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Lead Generation</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="card-light" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80" alt="Urban Nest" style="width: 100%; height: 220px; object-fit: cover;">
+          <div style="padding: 25px; flex-grow: 1;">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px;">Urban Nest Real Estate</h3>
+            <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 20px;">Real estate website with advanced property search and agent management.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Website</span>
+              <span style="font-size: 0.75rem; background: #f1f5f9; color: #64748b; padding: 4px 10px; border-radius: 4px;">Property Management</span>
+            </div>
+            <a href="#" style="color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 15px;">
+              View Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 40px;">
+        <button class="btn btn-outline" style="color: var(--secondary); border-color: #cbd5e1;">Load More Projects <i class="fa-solid fa-chevron-down" style="margin-left: 5px;"></i></button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Case Study -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div style="background: var(--secondary); border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Gym" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div style="flex: 2; padding: 40px; display: flex; flex-direction: column; justify-content: center; color: var(--white);">
+          <span style="display: inline-block; padding: 4px 12px; background: rgba(255,255,255,0.1); border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 15px; width: fit-content;">Featured Case Study</span>
+          <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 15px;">FitFlex Gym - Website Redesign</h2>
+          <p style="color: var(--text-muted); margin-bottom: 30px;">We redesigned FitFlex Gym's website to deliver a modern experience that motivates visitors and drives sign-ups.</p>
+          <div style="display: flex; gap: 40px; margin-bottom: 30px;">
+            <div>
+              <div style="font-size: 2rem; font-weight: 800; color: var(--white);">+148%</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted);">Increase in Leads</div>
+            </div>
+            <div>
+              <div style="font-size: 2rem; font-weight: 800; color: var(--white);">+92%</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted);">Membership Sign-ups</div>
+            </div>
+            <div>
+              <div style="font-size: 2rem; font-weight: 800; color: var(--white);">-38%</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted);">Bounce Rate</div>
+            </div>
+            <div>
+              <div style="font-size: 2rem; font-weight: 800; color: var(--white);">4.9/5</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted);">Client Rating</div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" style="width: fit-content;">View Case Study <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div style="background: var(--secondary); border-radius: 16px; padding: 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 30px;">
+        <div style="max-width: 500px; color: var(--white);">
+          <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 10px;">Have a Project in Mind?</h2>
+          <p style="color: var(--text-muted);">Let's build something amazing together.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px; color: var(--white); font-size: 0.9rem;">
+          <div><i class="fa-solid fa-check-circle text-primary"></i> Tailored Solutions</div>
+          <div><i class="fa-solid fa-check-circle text-primary"></i> On-Time Delivery</div>
+          <div><i class="fa-solid fa-check-circle text-primary"></i> Ongoing Support</div>
+        </div>
+        <div>
+          <a href="contact.html" class="btn btn-primary" style="padding: 15px 30px; font-size: 1.1rem;">Start Your Project <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom: 20px;"><img src="images/logo.png" alt="Nexumo Logo" style="height: 65px; border-radius: 4px;"></a>
+          <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 20px; max-width: 250px;">
+            Web & Mobile App Development Company based in Dubai.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="website-development.html">Website Development</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nexumo. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

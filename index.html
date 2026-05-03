@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexumo - Web & Mobile App Development for SMEs in Dubai. We build high-performance websites and mobile apps.">
+  <title>Nexumo | Web & Mobile App Development Agency Dubai</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Specific Home Page Overrides */
+    .service-card {
+      background: var(--white);
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 30px;
+      transition: var(--transition);
+      display: flex;
+      gap: 20px;
+    }
+    .service-card:hover {
+      border-color: var(--primary-light);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-5px);
+    }
+    .industry-mini-card {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background: var(--white);
+    }
+    .why-list li {
+      margin-bottom: 25px;
+      display: flex;
+      gap: 15px;
+      align-items: flex-start;
+    }
+    .why-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(37,99,235,0.1);
+      color: var(--primary);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .recent-work-card {
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .pricing-mini-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 15px;
+      background: var(--white);
+      text-align: center;
+      font-size: 0.8rem;
+      position: relative;
+    }
+    .pricing-mini-card.popular {
+      border: 2px solid var(--primary);
+    }
+    .pricing-mini-card.popular::before {
+      content: 'Most Popular';
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: white;
+      padding: 2px 10px;
+      border-radius: 10px;
+      font-size: 0.65rem;
+      font-weight: bold;
+    }
+    .pricing-mini-card ul {
+      text-align: left;
+      margin-top: 15px;
+      margin-bottom: 15px;
+    }
+    .pricing-mini-card ul li {
+      margin-bottom: 8px;
+      color: #64748b;
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Nexumo Logo" style="height: 55px; border-radius: 4px;"></a>
+      
+      <button class="mobile-menu-btn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        
+        <div class="dropdown">
+          <a href="services.html" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem; margin-left: 5px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="website-development.html" class="dropdown-item">Website Development</a>
+            <a href="mobile-app-development.html" class="dropdown-item">Mobile App Development</a>
+            <a href="e-commerce-development.html" class="dropdown-item">E-commerce Solutions</a>
+            <a href="booking-systems.html" class="dropdown-item">Booking Systems</a>
+            <a href="services.html" class="dropdown-item">Local SEO</a>
+            <a href="services.html" class="dropdown-item">Website Maintenance</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="industries.html" class="nav-link">Industries <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem; margin-left: 5px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="industries.html" class="dropdown-item">Salons & Spas</a>
+            <a href="industries.html" class="dropdown-item">Gyms & Fitness</a>
+            <a href="industries.html" class="dropdown-item">Restaurants & Cafes</a>
+            <a href="industries.html" class="dropdown-item">Clinics</a>
+            <a href="industries.html" class="dropdown-item">Real Estate</a>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="audit.html" class="btn btn-primary" style="margin-left: 15px;">Free Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1920&q=80') center/cover; position: relative;">
+    <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(90deg, rgba(11, 17, 32, 0.95) 0%, rgba(11, 17, 32, 0.8) 100%);"></div>
+    <div class="container grid grid-2" style="align-items: center; position: relative; z-index: 2;">
+      <div>
+        <div style="display: inline-block; padding: 5px 15px; background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.2); border-radius: 20px; color: var(--primary-light); font-size: 0.85rem; font-weight: 600; margin-bottom: 20px;">
+          Digital Solutions That Drive Growth
+        </div>
+        <h1 style="font-size: 3.5rem; font-weight: 800; line-height: 1.2; margin-bottom: 20px; color: var(--white);">
+          Web & Mobile App Development for SMEs in Dubai
+        </h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 30px; max-width: 90%;">
+          We help salons, gyms, restaurants, clinics, real estate agencies, and local businesses build high-performance websites and mobile apps that attract customers, simplify operations, and grow revenue.
+        </p>
+        <div style="display: flex; gap: 15px; margin-bottom: 40px;">
+          <a href="audit.html" class="btn btn-primary">Get Free Website Audit <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+          <a href="services.html" class="btn btn-outline">View Services <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+        </div>
+        
+        <div style="display: flex; gap: 30px; color: var(--text-muted); font-size: 0.9rem;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-location-dot text-primary" style="font-size: 1.2rem;"></i> Dubai Based Team
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-users text-primary" style="font-size: 1.2rem;"></i> Tailored for SMEs
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-bolt text-primary" style="font-size: 1.2rem;"></i> Fast Delivery & Support
+          </div>
+        </div>
+      </div>
+      
+      <div style="position: relative;">
+        <!-- Mockup Placeholder -->
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Dashboard Mockup" style="border-radius: 12px; box-shadow: var(--shadow-glow); border: 1px solid var(--secondary-border);">
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="container" style="margin-top: -40px; position: relative; z-index: 10; margin-bottom: 80px;">
+    <div style="background-color: var(--white); color: var(--secondary); border-radius: 12px; padding: 30px; display: flex; justify-content: space-between; align-items: center; box-shadow: var(--shadow-md); border: 1px solid #e2e8f0;">
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div style="width: 50px; height: 50px; background-color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.5rem;">
+          <i class="fa-solid fa-desktop"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; font-weight: 800;">250+</h3>
+          <p style="font-size: 0.9rem; color: #64748b;">Projects Delivered</p>
+        </div>
+      </div>
+      
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div style="width: 50px; height: 50px; background-color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.5rem;">
+          <i class="fa-regular fa-clock"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; font-weight: 800;">2hrs</h3>
+          <p style="font-size: 0.9rem; color: #64748b;">Average Response Time</p>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div style="width: 50px; height: 50px; background-color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.5rem;">
+          <i class="fa-regular fa-face-smile"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; font-weight: 800;">98%</h3>
+          <p style="font-size: 0.9rem; color: #64748b;">Client Satisfaction</p>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div style="width: 50px; height: 50px; background-color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.5rem;">
+          <i class="fa-solid fa-rocket"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; font-weight: 800;">5+</h3>
+          <p style="font-size: 0.9rem; color: #64748b;">Years in Business</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="section bg-white" style="padding-top: 0;">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title text-dark" style="font-size: 2rem;">Our Services</h2>
+        <p class="section-subtitle" style="color: #64748b; font-size: 1rem;">End-to-end digital solutions designed to help your business grow online.</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-solid fa-desktop"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">Website Development</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">Custom, fast and SEO-friendly websites that convert visitors into customers.</p>
+            <a href="website-development.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">Mobile App Development</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">iOS & Android apps that engage users and grow your business on the go.</p>
+            <a href="mobile-app-development.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-solid fa-cart-shopping"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">E-commerce Solutions</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">Secure, scalable online stores that drive sales and deliver great shopping experiences.</p>
+            <a href="e-commerce-development.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-regular fa-calendar-check"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">Booking Systems</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">Smart booking and scheduling systems that save time and reduce no-shows.</p>
+            <a href="booking-systems.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">Local SEO</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">Rank higher on Google, get found by local customers and grow your business.</p>
+            <a href="services.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div style="color: var(--primary); font-size: 2rem;"><i class="fa-solid fa-gear"></i></div>
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--secondary); margin-bottom: 10px;">Website Maintenance</h3>
+            <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 15px;">Regular updates, security, backups and performance monitoring for peace of mind.</p>
+            <a href="services.html" style="color: var(--text-muted); font-size: 1rem;"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section bg-white" style="padding-top: 0;">
+    <div class="container text-center">
+      <h2 class="section-title text-dark" style="font-size: 2rem;">Industries We Serve</h2>
+      <p class="section-subtitle" style="color: #64748b; font-size: 1rem; margin-bottom: 40px;">We understand your industry and build solutions that fit your business.</p>
+      
+      <div class="grid" style="grid-template-columns: repeat(6, 1fr); gap: 15px;">
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=300&q=80" alt="Salons" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-scissors" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Salons & Spas</h4>
+          </div>
+        </div>
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=300&q=80" alt="Gyms" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-dumbbell" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Gyms & Fitness</h4>
+          </div>
+        </div>
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=300&q=80" alt="Restaurants" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-utensils" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Restaurants & Cafes</h4>
+          </div>
+        </div>
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=300&q=80" alt="Clinics" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-stethoscope" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Clinics</h4>
+          </div>
+        </div>
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=300&q=80" alt="Real Estate" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-house" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Real Estate</h4>
+          </div>
+        </div>
+        <div class="industry-mini-card">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=300&q=80" alt="Cleaning" style="width: 100%; height: 80px; object-fit: cover;">
+          <div style="padding: 10px;">
+            <div style="width: 30px; height: 30px; background: var(--primary); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; margin: -25px auto 10px; border: 2px solid white; position: relative;"><i class="fa-solid fa-broom" style="font-size: 0.7rem;"></i></div>
+            <h4 style="font-size: 0.8rem; color: var(--secondary); font-weight: 700;">Cleaning Services</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split Section: Why Choose Us & Recent Work -->
+  <section class="section bg-white" style="padding-top: 20px;">
+    <div class="container grid" style="grid-template-columns: 1fr 2fr; gap: 40px;">
+      
+      <!-- Left: Why Choose Nexumo -->
+      <div>
+        <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 30px;">Why Choose Nexumo?</h2>
+        <ul class="why-list">
+          <li>
+            <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div>
+              <h4 style="font-weight: 700; color: var(--secondary); font-size: 0.95rem; margin-bottom: 5px;">Business-Focused Approach</h4>
+              <p style="color: #64748b; font-size: 0.85rem;">We build solutions that solve real business problems.</p>
+            </div>
+          </li>
+          <li>
+            <div class="why-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div>
+              <h4 style="font-weight: 700; color: var(--secondary); font-size: 0.95rem; margin-bottom: 5px;">Modern & Scalable Solutions</h4>
+              <p style="color: #64748b; font-size: 0.85rem;">Future-proof technology that grows with you.</p>
+            </div>
+          </li>
+          <li>
+            <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <h4 style="font-weight: 700; color: var(--secondary); font-size: 0.95rem; margin-bottom: 5px;">Transparent Pricing</h4>
+              <p style="color: #64748b; font-size: 0.85rem;">No hidden costs. Clear plans and deliverables.</p>
+            </div>
+          </li>
+          <li>
+            <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+              <h4 style="font-weight: 700; color: var(--secondary); font-size: 0.95rem; margin-bottom: 5px;">Dedicated Support</h4>
+              <p style="color: #64748b; font-size: 0.85rem;">We're here when you need us, before and after launch.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: Recent Work -->
+      <div>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 30px;">
+          <div>
+            <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Our Recent Work</h2>
+            <p style="color: #64748b; font-size: 0.9rem;">Explore some of the websites and apps we've built for businesses.</p>
+          </div>
+          <a href="portfolio.html" style="color: var(--primary); font-size: 0.9rem; font-weight: 600;">View All Projects</a>
+        </div>
+
+        <div class="grid grid-3" style="gap: 20px;">
+          <div class="recent-work-card">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=80" alt="Luxe Salon" style="width: 100%; height: 120px; object-fit: cover;">
+            <div style="padding: 15px 0;">
+              <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Luxe Salon</h4>
+              <p style="font-size: 0.8rem; color: #64748b;">Website Design & Development</p>
+            </div>
+          </div>
+          <div class="recent-work-card">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=400&q=80" alt="FitFlex Gym" style="width: 100%; height: 120px; object-fit: cover;">
+            <div style="padding: 15px 0;">
+              <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--secondary); margin-bottom: 5px;">FitFlex Gym</h4>
+              <p style="font-size: 0.8rem; color: #64748b;">Website Design & Development</p>
+            </div>
+          </div>
+          <div class="recent-work-card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=80" alt="Urban Bites" style="width: 100%; height: 120px; object-fit: cover;">
+            <div style="padding: 15px 0;">
+              <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Urban Bites Cafe</h4>
+              <p style="font-size: 0.8rem; color: #64748b;">Website & Online Ordering</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Split Section: Pricing & CTA -->
+  <section class="section bg-white" style="padding-top: 20px; padding-bottom: 100px;">
+    <div class="container grid" style="grid-template-columns: 1fr 1.5fr; gap: 40px;">
+      
+      <!-- Left: Pricing -->
+      <div>
+        <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Simple, Transparent Pricing</h2>
+        <p style="color: #64748b; font-size: 0.85rem; margin-bottom: 30px;">Choose a plan that fits your needs. All plans include support and free consultation.</p>
+        
+        <div class="grid grid-3" style="gap: 10px;">
+          <!-- Starter -->
+          <div class="pricing-mini-card">
+            <h4 style="font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Starter</h4>
+            <p style="color: #64748b; font-size: 0.7rem; margin-bottom: 15px;">Ideal for small businesses getting started.</p>
+            <div style="font-size: 1.2rem; font-weight: 800; color: var(--secondary);">AED 2,999</div>
+            <div style="font-size: 0.65rem; color: #64748b; margin-bottom: 15px;">One-time payment</div>
+            <ul style="list-style: none;">
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">5 Page Website</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Responsive Design</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Basic SEO</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Contact Form</span></li>
+            </ul>
+            <a href="pricing.html" style="display: block; width: 100%; border: 1px solid var(--primary); color: var(--primary); padding: 8px; border-radius: 4px; font-weight: 600; text-decoration: none;">Get Started</a>
+          </div>
+          <!-- Business -->
+          <div class="pricing-mini-card popular">
+            <h4 style="font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Business</h4>
+            <p style="color: #64748b; font-size: 0.7rem; margin-bottom: 15px;">Perfect for growing businesses.</p>
+            <div style="font-size: 1.2rem; font-weight: 800; color: var(--secondary);">AED 4,999</div>
+            <div style="font-size: 0.65rem; color: #64748b; margin-bottom: 15px;">One-time payment</div>
+            <ul style="list-style: none;">
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Up to 10 Pages</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">SEO Optimized</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Speed Optimization</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">WhatsApp Integration</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">1 Month Support</span></li>
+            </ul>
+            <a href="pricing.html" style="display: block; width: 100%; background: var(--primary); color: white; padding: 8px; border-radius: 4px; font-weight: 600; text-decoration: none;">Get Started</a>
+          </div>
+          <!-- Premium -->
+          <div class="pricing-mini-card">
+            <h4 style="font-weight: 700; color: var(--secondary); margin-bottom: 5px;">Premium</h4>
+            <p style="color: #64748b; font-size: 0.7rem; margin-bottom: 15px;">For businesses that need more.</p>
+            <div style="font-size: 1.2rem; font-weight: 800; color: var(--secondary);">AED 7,999</div>
+            <div style="font-size: 0.65rem; color: #64748b; margin-bottom: 15px;">One-time payment</div>
+            <ul style="list-style: none;">
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Up to 20 Pages</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Advanced Features</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">Booking / E-commerce</span></li>
+              <li><i class="fa-solid fa-check text-primary" style="font-size: 0.7rem;"></i> <span style="font-size: 0.75rem;">2 Months Support</span></li>
+            </ul>
+            <a href="pricing.html" style="display: block; width: 100%; border: 1px solid var(--primary); color: var(--primary); padding: 8px; border-radius: 4px; font-weight: 600; text-decoration: none;">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Main CTA -->
+      <div style="background: linear-gradient(135deg, var(--secondary) 0%, #1e3a8a 100%); border-radius: 12px; padding: 40px; color: var(--white); display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; box-shadow: var(--shadow-md);">
+        <div style="position: relative; z-index: 2;">
+          <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 15px; max-width: 300px;">Get Your Free Website Audit Today!</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 30px; max-width: 350px;">We'll review your website, identify opportunities and provide actionable recommendations to help you grow online.</p>
+          <a href="audit.html" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 10px;">Get Free Website Audit <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- CTA Mockup Image (absolute position on right) -->
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" alt="Audit" style="position: absolute; right: -50px; bottom: -20px; width: 350px; border-radius: 12px; border: 4px solid rgba(255,255,255,0.1); transform: rotate(-5deg); opacity: 0.9; z-index: 1;">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom: 20px;"><img src="images/logo.png" alt="Nexumo Logo" style="height: 65px; border-radius: 4px;"></a>
+          <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 20px; max-width: 250px;">
+            Web & Mobile App Solutions for Growing Businesses in Dubai. We build digital products that help SMEs attract, engage and convert more customers.
+          </p>
+          <div style="display: flex; gap: 15px;">
+            <a href="#" style="color: var(--text-muted); font-size: 1.2rem;"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" style="color: var(--text-muted); font-size: 1.2rem;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="color: var(--text-muted); font-size: 1.2rem;"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="website-development.html">Website Development</a></li>
+            <li><a href="mobile-app-development.html">Mobile App Development</a></li>
+            <li><a href="e-commerce-development.html">E-commerce Solutions</a></li>
+            <li><a href="booking-systems.html">Booking Systems</a></li>
+            <li><a href="services.html">Local SEO</a></li>
+            <li><a href="services.html">Website Maintenance</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="industries.html">Salons & Spas</a></li>
+            <li><a href="industries.html">Gyms & Fitness</a></li>
+            <li><a href="industries.html">Restaurants & Cafes</a></li>
+            <li><a href="industries.html">Clinics</a></li>
+            <li><a href="industries.html">Real Estate</a></li>
+            <li><a href="industries.html">Cleaning Services</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contact Us</h4>
+          <ul class="footer-links">
+            <li style="display: flex; gap: 10px; color: var(--text-muted);">
+              <i class="fa-solid fa-phone" style="margin-top: 5px;"></i>
+              <span>+971 50 123 4567</span>
+            </li>
+            <li style="display: flex; gap: 10px; color: var(--text-muted);">
+              <i class="fa-solid fa-envelope" style="margin-top: 5px;"></i>
+              <span>hello@nexumo.ae</span>
+            </li>
+            <li style="display: flex; gap: 10px; color: var(--text-muted);">
+              <i class="fa-solid fa-location-dot" style="margin-top: 5px;"></i>
+              <span>Dubai, United Arab Emirates</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nexumo. All Rights Reserved.</p>
+        <div style="display: flex; gap: 20px;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/971501234567" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
